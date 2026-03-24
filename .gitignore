@@ -1,0 +1,21 @@
+# Virtual Environment
+.venv/
+.env
+
+# Output directories
+output/
+
+# IDE
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# OS
+.DS_Store
+Thumbs.db
+
